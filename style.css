@@ -1,0 +1,124 @@
+/* this will Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: rgb(0, 0, 32);
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+/* GTA VI not same but likee Intro */
+#intro {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#intro-logo {
+    width: 200px;
+    opacity: 0;
+    animation: gtaIntro 3s ease-in-out forwards;
+}
+
+@keyframes gtaIntro {
+    0% { opacity: 0; transform: scale(0.5) rotate(-10deg); filter: drop-shadow(0 0 0px pink); }
+    20% { opacity: 1; transform: scale(1) rotate(0deg); filter: drop-shadow(0 0 20px pink); }
+    50% { filter: drop-shadow(0 0 40px cyan); }
+    80% { transform: scale(1.1); filter: drop-shadow(0 0 30px pink); }
+    100% { opacity: 0; transform: scale(1.3); }
+}
+
+/* Nav bar */
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rgb(4, 4, 60);
+}
+
+nav ul { display: flex; }
+nav ul li {
+    list-style: none;
+    margin: 0 23px;
+    cursor: pointer;
+}
+
+.left {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* Sections */
+.firstSection {
+    display: flex;
+    justify-content: space-around;
+    margin: 80px 0;
+}
+
+.leftSection {
+    font-size: 2rem;
+}
+
+.rightSection img {
+    width: 90%;
+    margin: 50px 0;
+}
+
+.firstSection > div {
+    width: 30%;
+}
+
+.purple {
+    color: blueviolet;
+}
+
+/* Button */
+.btn {
+    background: blueviolet;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background: purple;
+}
+
+.typing {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    min-height: 1.5rem;
+}
+/* Glow animation for logo */
+.logo {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        filter: drop-shadow(0 0 5px blueviolet);
+    }
+    to {
+        filter: drop-shadow(0 0 20px blueviolet);
+    }
+}
+
+/* Smooth fade-in for portfolio content */
+.fade-in {
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.fade-in.show {
+    opacity: 1;
+}
